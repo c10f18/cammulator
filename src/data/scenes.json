@@ -1,0 +1,207 @@
+[
+  {
+    "id": "morning",
+    "name": "해 뜨는 들판",
+    "focusDistanceM": 4,
+    "layers": [
+      { "id": "sky", "distanceM": 1000, "luminanceStops": 0.6, "source": { "type": "procedural", "draw": [
+        { "painter": "sky", "params": { "top": "#7f9cc0", "bottom": "#e6dccb", "horizon": 0.62, "clouds": 3, "seed": 4, "sunX": 0.78, "sunY": 0.52, "sunR": 0.022 } }
+      ] } },
+      { "id": "hills", "distanceM": 600, "source": { "type": "procedural", "draw": [
+        { "painter": "hills", "params": { "baseline": 0.6, "amplitude": 0.05, "color": "#8c9a92", "colorLow": "#6f7d72", "seed": 2 } }
+      ] } },
+      { "id": "trees", "distanceM": 60, "source": { "type": "procedural", "draw": [
+        { "painter": "trees", "params": { "baseline": 0.67, "count": 9, "minH": 0.08, "maxH": 0.17, "seed": 8 } }
+      ] } },
+      { "id": "field", "distanceM": 15, "source": { "type": "procedural", "draw": [
+        { "painter": "ground", "params": { "top": 0.66, "far": "#9c9b78", "near": "#77795a" } }
+      ] } },
+      { "id": "jogger", "distanceM": 4, "motion": { "speedMps": 2.8 }, "source": { "type": "procedural", "draw": [
+        { "painter": "person", "params": { "x": 0.42, "baseline": 0.9, "height": 0.48, "shirt": "#3f6fb0", "pants": "#2c2f36", "shadowLength": 0.6, "shadowOffset": 0.45, "shadowSoftness": 0.4, "shadowOpacity": 0.35 } }
+      ] } },
+      { "id": "grass", "distanceM": 1.3, "source": { "type": "procedural", "draw": [
+        { "painter": "grass", "params": { "top": 0.84, "blades": 140, "color": "#607e48", "flower": "#e2d27a", "seed": 3 } }
+      ] } }
+    ]
+  },
+  {
+    "id": "midday",
+    "name": "한낮의 광장",
+    "focusDistanceM": 5,
+    "layers": [
+      { "id": "sky", "distanceM": 1000, "luminanceStops": 0.8, "source": { "type": "procedural", "draw": [
+        { "painter": "sky", "params": { "top": "#5d86bf", "bottom": "#aac4de", "horizon": 0.6 } }
+      ] } },
+      { "id": "buildings", "distanceM": 80, "source": { "type": "procedural", "draw": [
+        { "painter": "skyline", "params": { "baseline": 0.62, "minH": 0.15, "maxH": 0.42, "color": "#c2bdb2", "color2": "#adb0b4", "color3": "#d0c8b8", "windowColor": "#3a4550", "seed": 21 } }
+      ] } },
+      { "id": "trees", "distanceM": 40, "source": { "type": "procedural", "draw": [
+        { "painter": "trees", "params": { "baseline": 0.66, "count": 5, "minH": 0.14, "maxH": 0.22, "seed": 12 } }
+      ] } },
+      { "id": "plaza", "distanceM": 15, "source": { "type": "procedural", "draw": [
+        { "painter": "ground", "params": { "top": 0.62, "far": "#bdb6a8", "near": "#a69e90" } }
+      ] } },
+      { "id": "car", "distanceM": 18, "motion": { "speedMps": 11 }, "source": { "type": "procedural", "draw": [
+        { "painter": "car", "params": { "x": 0.08, "baseline": 0.7, "width": 0.16, "body": "#c23b32", "shadowOpacity": 0.7 } }
+      ] } },
+      { "id": "walker", "distanceM": 5, "motion": { "speedMps": 1.4 }, "source": { "type": "procedural", "draw": [
+        { "painter": "person", "params": { "x": 0.6, "baseline": 0.93, "height": 0.46, "shirt": "#e3dccb", "pants": "#34495e", "shadowLength": 0.2, "shadowOffset": 0.05, "shadowSoftness": 0.05, "shadowOpacity": 0.75 } }
+      ] } },
+      { "id": "planter", "distanceM": 1.5, "source": { "type": "procedural", "draw": [
+        { "painter": "plant", "params": { "x": 0.07, "baseline": 1.03, "height": 0.55, "pot": "#8f8a80", "leaf": "#4d7a40" } }
+      ] } }
+    ]
+  },
+  {
+    "id": "evening",
+    "name": "노을 지는 도시",
+    "focusDistanceM": 6,
+    "layers": [
+      { "id": "sky", "distanceM": 1000, "luminanceStops": 0.9, "source": { "type": "procedural", "draw": [
+        { "painter": "sky", "params": { "top": "#56698f", "bottom": "#efc79a", "horizon": 0.62, "clouds": 2, "seed": 9, "sunX": 0.2, "sunY": 0.58, "sunR": 0.028 } }
+      ] } },
+      { "id": "skyline", "distanceM": 120, "source": { "type": "procedural", "draw": [
+        { "painter": "skyline", "params": { "baseline": 0.66, "minH": 0.1, "maxH": 0.36, "color": "#6f7178", "color2": "#7c7a78", "color3": "#5f636b", "windowColor": "#a8936c", "seed": 33 } }
+      ] } },
+      { "id": "road", "distanceM": 20, "source": { "type": "procedural", "draw": [
+        { "painter": "ground", "params": { "top": 0.66, "far": "#77746f", "near": "#5f5c58", "lines": 2, "lineColor": "rgba(235,225,200,0.5)" } }
+      ] } },
+      { "id": "car", "distanceM": 14, "motion": { "speedMps": 12 }, "source": { "type": "procedural", "draw": [
+        { "painter": "car", "params": { "x": 0.42, "baseline": 0.8, "width": 0.22, "body": "#d2d2cc", "window": "#2a3038" } }
+      ] } },
+      { "id": "person", "distanceM": 6, "source": { "type": "procedural", "draw": [
+        { "painter": "person", "params": { "x": 0.8, "baseline": 0.95, "height": 0.42, "shirt": "#2f4a3a", "pants": "#3a3530", "shadowLength": 0.7, "shadowOffset": 0.6, "shadowSoftness": 0.5, "shadowOpacity": 0.3 } }
+      ] } }
+    ]
+  },
+  {
+    "id": "overcast",
+    "name": "흐린 날의 거리",
+    "focusDistanceM": 5,
+    "layers": [
+      { "id": "sky", "distanceM": 1000, "luminanceStops": 0.7, "source": { "type": "procedural", "draw": [
+        { "painter": "sky", "params": { "top": "#b2b6bb", "bottom": "#d2d4d5", "horizon": 0.5 } }
+      ] } },
+      { "id": "buildings", "distanceM": 35, "source": { "type": "procedural", "draw": [
+        { "painter": "skyline", "params": { "baseline": 0.66, "minH": 0.32, "maxH": 0.58, "color": "#9a948c", "color2": "#8a8f94", "color3": "#a89f92", "windowColor": "#4a525a", "seed": 41 } }
+      ] } },
+      { "id": "street", "distanceM": 12, "source": { "type": "procedural", "draw": [
+        { "painter": "ground", "params": { "top": 0.66, "far": "#807f7c", "near": "#6a6a67" } }
+      ] } },
+      { "id": "cyclist", "distanceM": 9, "motion": { "speedMps": 4.5 }, "source": { "type": "procedural", "draw": [
+        { "painter": "person", "params": { "x": 0.78, "baseline": 0.8, "height": 0.3, "shirt": "#7b4a8c", "pants": "#2c2c34", "shadowOpacity": 0.15, "shadowSoftness": 0.9, "shadowOffset": 0 } }
+      ] } },
+      { "id": "walker", "distanceM": 5, "motion": { "speedMps": 1.4 }, "source": { "type": "procedural", "draw": [
+        { "painter": "person", "params": { "x": 0.42, "baseline": 0.93, "height": 0.5, "shirt": "#c9a23a", "pants": "#3b4048", "shadowOpacity": 0.2, "shadowSoftness": 0.9, "shadowLength": 0.3, "shadowOffset": 0 } }
+      ] } }
+    ]
+  },
+  {
+    "id": "clear",
+    "name": "맑은 날의 공원",
+    "focusDistanceM": 8,
+    "layers": [
+      { "id": "sky", "distanceM": 1000, "luminanceStops": 0.6, "source": { "type": "procedural", "draw": [
+        { "painter": "sky", "params": { "top": "#3f74c0", "bottom": "#9cc0e4", "horizon": 0.6, "clouds": 4, "seed": 17 } }
+      ] } },
+      { "id": "mountains", "distanceM": 900, "source": { "type": "procedural", "draw": [
+        { "painter": "hills", "params": { "baseline": 0.58, "amplitude": 0.09, "color": "#8299aa", "colorLow": "#7390a0", "seed": 5 } }
+      ] } },
+      { "id": "trees", "distanceM": 50, "source": { "type": "procedural", "draw": [
+        { "painter": "trees", "params": { "baseline": 0.65, "count": 7, "minH": 0.12, "maxH": 0.24, "color": "#3f6b35", "light": "#79a85e", "seed": 19 } }
+      ] } },
+      { "id": "lawn", "distanceM": 20, "source": { "type": "procedural", "draw": [
+        { "painter": "ground", "params": { "top": 0.63, "far": "#8fae6a", "near": "#6f9150" } }
+      ] } },
+      { "id": "runner", "distanceM": 8, "motion": { "speedMps": 5 }, "source": { "type": "procedural", "draw": [
+        { "painter": "person", "params": { "x": 0.36, "baseline": 0.86, "height": 0.34, "shirt": "#e2b33c", "pants": "#30343c", "shadowLength": 0.3, "shadowOffset": 0.25, "shadowSoftness": 0.08, "shadowOpacity": 0.65 } }
+      ] } },
+      { "id": "grass", "distanceM": 1.5, "source": { "type": "procedural", "draw": [
+        { "painter": "grass", "params": { "top": 0.86, "blades": 120, "color": "#55803f", "flower": "#f0f0f0", "seed": 6 } }
+      ] } }
+    ]
+  },
+  {
+    "id": "incandescent",
+    "name": "백열등 거실",
+    "focusDistanceM": 3,
+    "layers": [
+      { "id": "room", "distanceM": 5, "source": { "type": "procedural", "draw": [
+        { "painter": "room", "params": { "horizon": 0.7, "wallTop": "#cdc4b5", "wall": "#ddd4c5", "floorFar": "#8a6a4e", "floor": "#6e533d", "boards": 10 } },
+        { "painter": "rect", "params": { "x": 0.6, "y": 0.1, "w": 0.24, "h": 0.36, "color": "#eeebe4", "inner": "#1b2130", "inset": 0.008 } },
+        { "painter": "rect", "params": { "x": 0.36, "y": 0.18, "w": 0.14, "h": 0.18, "color": "#5a4636", "inner": "#a7b4a0", "inset": 0.006 } }
+      ] } },
+      { "id": "sofa", "distanceM": 4.2, "source": { "type": "procedural", "draw": [
+        { "painter": "rect", "params": { "x": 0.28, "y": 0.46, "w": 0.44, "h": 0.16, "color": "#7b4b3a", "radius": 0.012 } },
+        { "painter": "rect", "params": { "x": 0.26, "y": 0.56, "w": 0.48, "h": 0.16, "color": "#8c5644", "radius": 0.012 } }
+      ] } },
+      { "id": "lamp", "distanceM": 4.5, "source": { "type": "procedural", "draw": [
+        { "painter": "lamp", "params": { "x": 0.16, "baseline": 0.84, "top": 0.3 } }
+      ] } },
+      { "id": "lamp-light", "distanceM": 4.5, "luminanceStops": 3.5, "source": { "type": "procedural", "draw": [
+        { "painter": "glow", "params": { "x": 0.16, "y": 0.385, "r": 0.05, "color": "#fff8ea" } }
+      ] } },
+      { "id": "person", "distanceM": 3, "motion": { "speedMps": 0.9 }, "source": { "type": "procedural", "draw": [
+        { "painter": "person", "params": { "x": 0.58, "baseline": 0.99, "height": 0.62, "shirt": "#4e6a8a", "pants": "#3b3630", "shadowOpacity": 0.3, "shadowSoftness": 0.7, "shadowOffset": -0.1 } }
+      ] } },
+      { "id": "plant", "distanceM": 1.1, "source": { "type": "procedural", "draw": [
+        { "painter": "plant", "params": { "x": 0.9, "baseline": 1.03, "height": 0.45 } }
+      ] } }
+    ]
+  },
+  {
+    "id": "daylight-led",
+    "name": "주광 LED 작업실",
+    "focusDistanceM": 3.5,
+    "layers": [
+      { "id": "room", "distanceM": 6, "source": { "type": "procedural", "draw": [
+        { "painter": "room", "params": { "horizon": 0.7, "wallTop": "#d9dcdf", "wall": "#e6e8ea", "floorFar": "#a19c95", "floor": "#8d8880" } },
+        { "painter": "rect", "params": { "x": 0.68, "y": 0.18, "w": 0.22, "h": 0.42, "color": "#b9a789" } },
+        { "painter": "rect", "params": { "x": 0.69, "y": 0.3, "w": 0.2, "h": 0.015, "color": "#8a7a62" } },
+        { "painter": "rect", "params": { "x": 0.69, "y": 0.44, "w": 0.2, "h": 0.015, "color": "#8a7a62" } }
+      ] } },
+      { "id": "led-panel", "distanceM": 6, "luminanceStops": 2.5, "source": { "type": "procedural", "draw": [
+        { "painter": "rect", "params": { "x": 0.3, "y": 0.04, "w": 0.36, "h": 0.05, "color": "#ffffff" } }
+      ] } },
+      { "id": "desk", "distanceM": 4.5, "source": { "type": "procedural", "draw": [
+        { "painter": "rect", "params": { "x": 0.12, "y": 0.6, "w": 0.5, "h": 0.035, "color": "#c9b89f" } },
+        { "painter": "rect", "params": { "x": 0.14, "y": 0.635, "w": 0.015, "h": 0.16, "color": "#4a4a4a" } },
+        { "painter": "rect", "params": { "x": 0.585, "y": 0.635, "w": 0.015, "h": 0.16, "color": "#4a4a4a" } },
+        { "painter": "rect", "params": { "x": 0.28, "y": 0.4, "w": 0.18, "h": 0.17, "color": "#202226", "inner": "#3a5f8a", "inset": 0.006 } },
+        { "painter": "rect", "params": { "x": 0.36, "y": 0.57, "w": 0.02, "h": 0.03, "color": "#202226" } }
+      ] } },
+      { "id": "person", "distanceM": 3.5, "motion": { "speedMps": 1.2 }, "source": { "type": "procedural", "draw": [
+        { "painter": "person", "params": { "x": 0.74, "baseline": 0.97, "height": 0.6, "shirt": "#d46a4a", "pants": "#2f3a4a", "shadowOpacity": 0.25, "shadowSoftness": 0.6, "shadowOffset": 0 } }
+      ] } },
+      { "id": "plant", "distanceM": 1.2, "source": { "type": "procedural", "draw": [
+        { "painter": "plant", "params": { "x": 0.05, "baseline": 1.03, "height": 0.52, "pot": "#e8e4dc" } }
+      ] } }
+    ]
+  },
+  {
+    "id": "fluorescent",
+    "name": "형광등 사무실",
+    "focusDistanceM": 4,
+    "layers": [
+      { "id": "room", "distanceM": 8, "source": { "type": "procedural", "draw": [
+        { "painter": "room", "params": { "horizon": 0.66, "wallTop": "#d2d4ce", "wall": "#dcded8", "floorFar": "#8f928a", "floor": "#7c7f78" } }
+      ] } },
+      { "id": "ceiling-lights", "distanceM": 7, "luminanceStops": 3, "source": { "type": "procedural", "draw": [
+        { "painter": "tubes", "params": { "count": 3, "y": 0.06, "w": 0.2 } }
+      ] } },
+      { "id": "cubicles", "distanceM": 5.5, "source": { "type": "procedural", "draw": [
+        { "painter": "rect", "params": { "x": -0.02, "y": 0.48, "w": 0.34, "h": 0.22, "color": "#8c95a0" } },
+        { "painter": "rect", "params": { "x": 0.68, "y": 0.48, "w": 0.36, "h": 0.22, "color": "#8c95a0" } },
+        { "painter": "rect", "params": { "x": 0.08, "y": 0.36, "w": 0.13, "h": 0.12, "color": "#1f2125", "inner": "#4a6b8f", "inset": 0.005 } },
+        { "painter": "rect", "params": { "x": 0.78, "y": 0.36, "w": 0.13, "h": 0.12, "color": "#1f2125", "inner": "#4a6b8f", "inset": 0.005 } }
+      ] } },
+      { "id": "person", "distanceM": 4, "motion": { "speedMps": 1.3 }, "source": { "type": "procedural", "draw": [
+        { "painter": "person", "params": { "x": 0.5, "baseline": 0.94, "height": 0.56, "shirt": "#ececea", "pants": "#2d3440", "shadowOpacity": 0.2, "shadowSoftness": 0.8, "shadowOffset": 0 } }
+      ] } },
+      { "id": "desk-edge", "distanceM": 1.4, "source": { "type": "procedural", "draw": [
+        { "painter": "rect", "params": { "x": -0.02, "y": 0.9, "w": 1.04, "h": 0.12, "color": "#b2aa92" } },
+        { "painter": "rect", "params": { "x": 0.7, "y": 0.8, "w": 0.08, "h": 0.12, "color": "#f2f2ee", "radius": 0.01 } }
+      ] } }
+    ]
+  }
+]
