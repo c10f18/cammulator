@@ -1,0 +1,178 @@
+[
+  {
+    "id": "morning",
+    "name": "아침",
+    "description": "낮은 태양, 부드럽고 따뜻한 자연광",
+    "environment": {
+      "sceneEv100": 12,
+      "lightKelvin": 3500,
+      "lightDuv": 0,
+      "summary": "해가 낮게 떠 빛이 대기를 길게 통과하므로 파란빛이 흩어지고 붉은빛이 많이 남습니다."
+    },
+    "settings": {
+      "iso": 100,
+      "shutterSpeed": 0.008,
+      "aperture": 5.6,
+      "whiteBalanceKelvin": 5200,
+      "exposureCompensation": 0,
+      "tint": 0
+    },
+    "sceneId": "morning",
+    "previewAsset": null,
+    "learningNote": "WB를 광원(3500K)이 아닌 주광(5200K)에 두어 아침빛의 따뜻함을 일부러 남겼습니다. WB를 3500K로 내리면 색이 중립에 가까워집니다."
+  },
+  {
+    "id": "midday",
+    "name": "한낮",
+    "description": "강한 직사광, 높은 광량과 대비",
+    "environment": {
+      "sceneEv100": 15,
+      "lightKelvin": 5500,
+      "lightDuv": 0,
+      "summary": "머리 위의 태양이 짧고 진한 그림자를 만듭니다. 밝은 곳과 그림자의 차이가 커서 하이라이트가 쉽게 날아갑니다."
+    },
+    "settings": {
+      "iso": 100,
+      "shutterSpeed": 0.004,
+      "aperture": 11,
+      "whiteBalanceKelvin": 5200,
+      "exposureCompensation": 0,
+      "tint": 0
+    },
+    "sceneId": "midday",
+    "previewAsset": null,
+    "learningNote": "'Sunny 16' 규칙(맑은 날 f/16, 셔터 1/ISO)과 같은 노출입니다. f/11·1/250s는 f/16·1/125s와 빛의 양이 같습니다."
+  },
+  {
+    "id": "evening",
+    "name": "저녁",
+    "description": "낮은 조도, 따뜻한 노을빛",
+    "environment": {
+      "sceneEv100": 10,
+      "lightKelvin": 3000,
+      "lightDuv": 0,
+      "summary": "해가 지평선에 가까워 빛이 약하고 붉습니다. 한낮보다 약 5스톱(1/32) 어둡습니다."
+    },
+    "settings": {
+      "iso": 200,
+      "shutterSpeed": 0.008,
+      "aperture": 4,
+      "whiteBalanceKelvin": 5200,
+      "exposureCompensation": 0,
+      "tint": 0
+    },
+    "sceneId": "evening",
+    "previewAsset": null,
+    "learningNote": "빛이 부족해 조리개를 열고(f/4) ISO를 올렸습니다. 지나가는 자동차를 정지시키려면 셔터를 더 빠르게 하고, 그만큼 ISO를 더 올려야 합니다."
+  },
+  {
+    "id": "overcast",
+    "name": "흐린 날",
+    "description": "확산광, 부드러운 그림자, 상대적으로 낮은 광량",
+    "environment": {
+      "sceneEv100": 12,
+      "lightKelvin": 6800,
+      "lightDuv": 0,
+      "summary": "구름이 빛을 고르게 퍼뜨려 그림자가 거의 없고 색온도가 높아 약간 푸른빛을 띱니다."
+    },
+    "settings": {
+      "iso": 200,
+      "shutterSpeed": 0.004,
+      "aperture": 5.6,
+      "whiteBalanceKelvin": 6000,
+      "exposureCompensation": 0,
+      "tint": 0
+    },
+    "sceneId": "overcast",
+    "previewAsset": null,
+    "learningNote": "걷는 사람을 선명하게 담으려고 셔터를 1/250s로 두고 ISO 200으로 밝기를 맞췄습니다. 셔터를 1/15s까지 늦춰 잔상을 확인해 보세요."
+  },
+  {
+    "id": "clear",
+    "name": "맑은 날",
+    "description": "충분한 자연광, 선명한 그림자",
+    "environment": {
+      "sceneEv100": 14,
+      "lightKelvin": 5800,
+      "lightDuv": 0,
+      "summary": "직사광과 푸른 하늘빛이 섞인 표준적인 주간 조명입니다."
+    },
+    "settings": {
+      "iso": 100,
+      "shutterSpeed": 0.004,
+      "aperture": 8,
+      "whiteBalanceKelvin": 5200,
+      "exposureCompensation": 0,
+      "tint": 0
+    },
+    "sceneId": "clear",
+    "previewAsset": null,
+    "learningNote": "빛이 충분해 가장 낮은 ISO로 노이즈 없이 찍을 수 있습니다. 조리개를 f/2로 열면 셔터를 4스톱 빠르게 해야 같은 밝기가 됩니다."
+  },
+  {
+    "id": "incandescent",
+    "name": "백열등",
+    "description": "따뜻한 주황·노란 계열 실내 조명",
+    "environment": {
+      "sceneEv100": 6,
+      "lightKelvin": 2700,
+      "lightDuv": 0,
+      "summary": "필라멘트가 내는 빛은 붉은 성분이 많습니다(약 2700K). 실외 한낮보다 약 9스톱(1/500) 어둡습니다."
+    },
+    "settings": {
+      "iso": 800,
+      "shutterSpeed": 0.016666666666666666,
+      "aperture": 2.8,
+      "whiteBalanceKelvin": 3200,
+      "exposureCompensation": 0,
+      "tint": 0
+    },
+    "sceneId": "incandescent",
+    "previewAsset": null,
+    "learningNote": "WB를 3200K로 두어 주황빛을 대부분 보정했습니다. WB를 5200K(주광)로 올리면 카메라가 보정을 덜 해서 이미지가 훨씬 주황색이 됩니다."
+  },
+  {
+    "id": "daylight-led",
+    "name": "주광등",
+    "description": "자연광에 가까운 중성~차가운 실내 조명",
+    "environment": {
+      "sceneEv100": 8,
+      "lightKelvin": 5600,
+      "lightDuv": 0,
+      "summary": "주광색 LED는 한낮 햇빛과 비슷한 색온도로 만들어집니다. 밝기는 실내 수준입니다."
+    },
+    "settings": {
+      "iso": 800,
+      "shutterSpeed": 0.008,
+      "aperture": 4,
+      "whiteBalanceKelvin": 5600,
+      "exposureCompensation": 0,
+      "tint": 0
+    },
+    "sceneId": "daylight-led",
+    "previewAsset": null,
+    "learningNote": "광원 색온도에 WB를 맞춰 색이 중립입니다. 실내는 빛이 적어 ISO 800이 필요합니다. ISO를 100으로 내리고 셔터를 늦춰 밝기를 맞춰 보세요."
+  },
+  {
+    "id": "fluorescent",
+    "name": "형광등",
+    "description": "광원에 따라 녹색 편향이 나타날 수 있는 실내 조명",
+    "environment": {
+      "sceneEv100": 7,
+      "lightKelvin": 4000,
+      "lightDuv": 0.008,
+      "summary": "형광등은 스펙트럼이 고르지 않아 색온도만으로 설명되지 않는 녹색 편향이 생깁니다. 여기서는 duv +0.008로 근사했습니다."
+    },
+    "settings": {
+      "iso": 800,
+      "shutterSpeed": 0.016666666666666666,
+      "aperture": 4,
+      "whiteBalanceKelvin": 4000,
+      "exposureCompensation": 0,
+      "tint": 0
+    },
+    "sceneId": "fluorescent",
+    "previewAsset": null,
+    "learningNote": "색온도는 맞췄지만 Tint가 0이라 녹색 기운이 남아 있습니다. Tint를 자홍(M) 쪽으로 약 +80 옮기면 중립이 됩니다."
+  }
+]
